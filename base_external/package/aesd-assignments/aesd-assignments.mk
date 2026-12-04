@@ -4,7 +4,7 @@
 #
 ##############################################################
 
-AESD_ASSIGNMENTS_VERSION = 4bd90e940b06ee75d58999ebf0d06cb56a06a58c
+AESD_ASSIGNMENTS_VERSION = 980ae2bf897377e10776c67cf761b26829f0748a
 AESD_ASSIGNMENTS_SITE = git@github.com:ela-ben-ahmed/aeld-assignment-3-and-later.git
 AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
